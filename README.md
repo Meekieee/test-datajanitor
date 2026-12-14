@@ -41,8 +41,6 @@ For Excel export:
 python -m pip install "datajanitor[excel]"
 ```
 
-The distribution name `datajanitor` must be checked for availability on PyPI before publication.
-
 ## Quick start
 
 ```python
